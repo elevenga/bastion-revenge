@@ -1,0 +1,15 @@
+{
+  "name": "Bastion",
+  "description": "Zakrywa wiadomości z treściami z listy Bastiona.",
+  "authors": [
+    {
+      "name": "Pierun",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "hash": "69affaa2c723b24d4609ed2900459db94d35fee233f40dbce1d6a4759f56206f",
+  "vendetta": {
+    "icon": "ic_shield"
+  }
+}
